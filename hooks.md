@@ -494,29 +494,57 @@ Tema Atual: Claro
 
 ---
 
-# Desafio Final
+## Continuação do Projeto da Cafeteria ☕
 
-Crie um **Painel de Café** para a cafeteria Grão.
+Este exercício é uma continuação do projeto da cafeteria **Grão**, desenvolvido durante as aulas do **Professor Leonardo Souza**.
 
-A página deve possuir:
+A ideia é aproveitar a estrutura que vocês já construíram (componentes, props e organização do projeto) para adicionar interatividade utilizando os Hooks **useState** e **useEffect**.
 
-- contador de cafés vendidos;
-- botão "Vender Café";
-- botão "Cancelar Venda";
-- botão "Fechar Caixa".
+Não é necessário criar um projeto novo. Implemente as funcionalidades abaixo no projeto existente.
 
-Regras:
+---
 
-- o contador inicia em 0;
-- quando chegar em 10 cafés vendidos, mostrar um alerta;
-- quando chegar em 25 cafés, trocar a cor do contador;
-- quando chegar em 50 cafés, mostrar uma mensagem de parabéns;
-- alterar o título da aba do navegador para:
+## Requisitos
+
+Adicione à aplicação um **Painel de Controle** para a cafeteria contendo:
+
+- Um contador de cafés vendidos;
+- Um botão **Vender Café**;
+- Um botão **Cancelar Venda**;
+- Um botão **Fechar Caixa**.
+
+---
+
+## Regras
+
+### Contador
+
+- O contador deve iniciar em **0**.
+- Ao clicar em **Vender Café**, o contador deve aumentar em **1**.
+- Ao clicar em **Cancelar Venda**, o contador deve diminuir em **1**, mas nunca poderá ficar abaixo de **0**.
+- Ao clicar em **Fechar Caixa**, o contador deve voltar para **0**.
+
+---
+
+## Utilizando useEffect
+
+Implemente os seguintes comportamentos utilizando **useEffect**:
+
+- Quando o contador chegar a **10 cafés vendidos**, exiba um alerta informando que a cafeteria atingiu a primeira meta de vendas.
+- Quando o contador chegar a **25 cafés vendidos**, altere a cor do contador para verde.
+- Quando o contador chegar a **50 cafés vendidos**, exiba uma mensagem de parabéns pela excelente quantidade de vendas.
+
+Além disso, sempre que o contador for alterado, atualize o título da aba do navegador para o formato:
+
+```
+Grão • X cafés vendidos
+```
+
+Exemplo:
 
 ```
 Grão • 18 cafés vendidos
 ```
-
 Utilize obrigatoriamente:
 
 - Componentes
